@@ -1,31 +1,49 @@
 {
-  "hash": "60fa2afa",
-  "configHash": "784db5f0",
+  "hash": "110957dd",
+  "configHash": "20ae86f6",
   "lockfileHash": "6db717a2",
-  "browserHash": "e2ff10f7",
+  "browserHash": "3a026d67",
   "optimized": {
     "@angular/core": {
       "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
       "file": "@angular_core.js",
-      "fileHash": "c809ab15",
+      "fileHash": "3fa1d442",
       "needsInterop": false
     },
     "@angular/platform-browser": {
       "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
       "file": "@angular_platform-browser.js",
-      "fileHash": "0ed49e9d",
+      "fileHash": "1111c205",
       "needsInterop": false
     },
     "@angular/router": {
       "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
       "file": "@angular_router.js",
-      "fileHash": "17e9fdeb",
+      "fileHash": "5cb897ae",
+      "needsInterop": false
+    },
+    "@angular/material/toolbar": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/toolbar.mjs",
+      "file": "@angular_material_toolbar.js",
+      "fileHash": "39e8f5e4",
+      "needsInterop": false
+    },
+    "@angular/cdk/bidi": {
+      "src": "../../../../../../node_modules/@angular/cdk/fesm2022/bidi.mjs",
+      "file": "@angular_cdk_bidi.js",
+      "fileHash": "265e72a9",
       "needsInterop": false
     }
   },
   "chunks": {
-    "chunk-UDCCXAHT": {
-      "file": "chunk-UDCCXAHT.js"
+    "chunk-L77FRIKO": {
+      "file": "chunk-L77FRIKO.js"
+    },
+    "chunk-6VOIZLXU": {
+      "file": "chunk-6VOIZLXU.js"
+    },
+    "chunk-W3WMOECN": {
+      "file": "chunk-W3WMOECN.js"
     },
     "chunk-LU6X7SA5": {
       "file": "chunk-LU6X7SA5.js"
